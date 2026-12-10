@@ -151,7 +151,7 @@
       if (demo) { await new Promise(r => setTimeout(r, 700)); res = { ok: true, demo: true }; }
       else {
         const r = await fetch(api, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-          body: JSON.stringify({ ...data, start: chosen.toISOString(), tz }) });
+          body: JSON.stringify({ ...data, kind: 'hire', start: chosen.toISOString(), tz }) });
         res = await r.json();
       }
     } catch (x) { res = { ok: false, error: 'network' }; }

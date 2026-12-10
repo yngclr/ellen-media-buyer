@@ -23,6 +23,7 @@ const CONFIG = {
     7: [],
   },
   TITLE: 'Discovery call: {name} x Ellen',
+  TITLE_HIRE: 'Intro call: {name} x Ellen',      // bookings from the hiring site (kind: 'hire')
   NOTIFY_ME: true,                  // also email you a summary when someone books
 };
 
@@ -54,18 +55,19 @@ function doPost(e) {
     const end = new Date(start.getTime() + CONFIG.LENGTH_MIN * 60000);
     const business = String(d.business || '').trim().slice(0, 200);
     const notes = String(d.notes || '').trim().slice(0, 2000);
+    const hire = d.kind === 'hire';                                   // hiring site; med spa site sends no kind
     const description = [
-      'Booked from ellen-portfolio website.',
+      hire ? 'Booked from the media buyer portfolio.' : 'Booked from ellen-portfolio website.',
       '',
       'Name: ' + name,
       'Email: ' + email,
-      business ? 'Business: ' + business : '',
-      notes ? '\nWhat they need help with:\n' + notes : '',
+      business ? (hire ? 'Company: ' : 'Business: ') + business : '',
+      notes ? (hire ? '\nAbout the role:\n' : '\nWhat they need help with:\n') + notes : '',
       d.tz ? '\nTheir time zone: ' + d.tz : '',
     ].filter(Boolean).join('\n');
 
     const event = Calendar.Events.insert({
-      summary: CONFIG.TITLE.replace('{name}', name),
+      summary: (hire ? CONFIG.TITLE_HIRE : CONFIG.TITLE).replace('{name}', name),
       description: description,
       start: { dateTime: start.toISOString() },
       end: { dateTime: end.toISOString() },
@@ -76,7 +78,7 @@ function doPost(e) {
 
     if (CONFIG.NOTIFY_ME) {
       const when = Utilities.formatDate(start, CONFIG.TIMEZONE, "EEE d MMM yyyy, h:mm a '(" + CONFIG.TIMEZONE + ")'");
-      MailApp.sendEmail(Session.getEffectiveUser().getEmail(), 'New discovery call: ' + name + ', ' + when,
+      MailApp.sendEmail(Session.getEffectiveUser().getEmail(), (hire ? 'New intro call: ' : 'New discovery call: ') + name + ', ' + when,
         description + '\n\nMeet: ' + (event.hangoutLink || 'see calendar event'));
     }
     return json_({ ok: true, meet: event.hangoutLink || '' });
