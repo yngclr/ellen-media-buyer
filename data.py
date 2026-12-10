@@ -5,22 +5,35 @@ SITE = {
     # script here (see booking/SETUP.md), then run build.py.
     # Left empty, the live site shows email and WhatsApp buttons instead.
     "booking_api": "https://script.google.com/macros/s/AKfycbwQ04Uq5SE5yJThZRg88Gun65sAleZvUFCWih-otHUgdkQ1rppSLzVRgHMXaLW9UNZP/exec",
-    "mailto": "mailto:ellenjoydcalaor@gmail.com?subject=Discovery%20Call%20Inquiry&amp;body=Hi%20Ellen%2C%0A%0AI%20came%20across%20your%20portfolio%20and%20I%27d%20like%20to%20learn%20more%20about%20working%20together.%0A%0ABusiness%20Name%3A%0AWebsite%20or%20Instagram%3A%0AWhat%20I%20need%20help%20with%3A%0AMy%20biggest%20bottleneck%20right%20now%3A%0AMonthly%20support%20budget%3A%0A%0AThank%20you%21",
-    "whatsapp": "https://wa.me/639619568203?text=Hi%20Ellen%2C%20I%20came%20across%20your%20portfolio%20and%20I%27d%20like%20to%20learn%20more%20about%20working%20together.",
+    "mailto": "mailto:ellenjoydcalaor@gmail.com?subject=Media%20Buyer%20Role&amp;body=Hi%20Ellen%2C%0A%0AI%20came%20across%20your%20portfolio%20and%20I%27d%20like%20to%20talk%20about%20a%20media%20buying%20role.%0A%0ACompany%3A%0ARole%3A%0AHours%20and%20schedule%3A%0AMonthly%20ad%20spend%3A%0A%0AThank%20you%21",
+    "whatsapp": "https://wa.me/639619568203?text=Hi%20Ellen%2C%20I%20came%20across%20your%20portfolio%20and%20I%27d%20like%20to%20talk%20about%20a%20media%20buying%20role.",
 }
 
 EXPERIENCE = [
     {
-        "dates": "2026 – Present",  # WAITING ON ELLEN: exact start month and title at Servedia
-        "role": "Media Buyer",
-        "org": "Servedia · Med spa growth agency",
-        "summary": "Run Meta Ads, offers, funnels, and creative for a portfolio of med spa clients across the US and Canada, with a focus on lead quality and booked consultations.",
+        "dates": "Mar 2026 – Present",
+        "role": "Conversion Tracking and Optimization Specialist",
+        "org": "Beasley Media Group",
+        "summary": "Launch and optimize Meta campaigns for advertisers across Beasley's radio stations, handling up to 100 campaigns at a time against contracted impression goals and deadlines.",
         "did": [
-            "Own Meta Ads strategy, launches, testing, and optimization for multiple med spa accounts",
-            "Shape treatment offers and campaign angles with each clinic",
-            "Build conversion-focused GoHighLevel funnels and booking flows",
-            "Direct and produce static and video ad creative",
-            "Track CPL, cost per booking, and show rate to guide the next test",
+            "Launch Meta campaigns from approved orders, built to brand and compliance standards",
+            "Own budget decisions and pacing so every campaign hits its impression goal on time",
+            "Cut the number of campaigns that needed extensions to finish delivery",
+            "Reduced over-delivery and overspend, protecting the company's margin",
+            "Check every launch and change before it goes live, with proof on file",
+        ],
+    },
+    {
+        "dates": "Jun 2026 – Nov 2026",
+        "role": "Media Buyer",
+        "org": "Servedia · Growth agency for med spas",
+        "summary": "Ran Meta Ads, offers, funnels, and creative for a book of med spa accounts across the US and Canada, with a focus on lead quality and booked consultations.",
+        "did": [
+            "Owned Meta Ads strategy, launches, creative testing, and optimization across multiple accounts at once",
+            "Scaled a winning account nearly 4× in spend while its cost per lead went down",
+            "Shaped offers and campaign angles with each client",
+            "Built conversion-focused GoHighLevel funnels and booking flows",
+            "Tracked CPL, cost per booking, and show rate to decide the next test",
         ],
     },
     {
@@ -107,6 +120,28 @@ ROLE = ["Offer strategy", "Funnel build", "Ad creative", "Meta Ads buying & opti
 CLINIC = "The clinic's own team handled calls, follow-up, and booking."
 CASES = [
     {
+        "id": "avu-collective", "feature": True, "series": "avu",
+        "client": "AVU Collective", "kicker": "Med spa · Illinois · ~$500/day",
+        "headline": "scaled nearly 4× in spend while cost per lead went down.",
+        "hero_stat": "~4× spend, lower CPL",
+        "chips": ["7× bookings", "4× leads", "CPB −51%"],
+        "image": "assets/img/work/avu-winner.jpg", "image_alt": "AVU Collective winning before-and-after ad",
+        "situation": "The clinic wanted more booked consults and needed proof that a much bigger budget would still produce affordable leads.",
+        "did": ["Built the account around the Clearlift Pro Non-Surgical Facelift at a clear $199 intro price",
+                "Ran a 14-ad creative test and scaled the winning minimalist before-and-after",
+                "Turned off ads that broke cost-per-lead rules within days to protect a $14K+ monthly budget",
+                "Kept the funnel and ads saying the same offer, word for word"],
+        "result": "In September and October the account averaged 624 leads a month at $19.83, while scaling to $12K+ a month in spend, and 135 booked consults a month at $91 each, up from about 19 a month at $188. The clinic renewed.",
+        "metrics": [{"label": "Booked consults / month", "before": "19", "after": "135", "note": "Cost per booking $188 → $91 (Hub)"},
+                    {"label": "Leads / month", "before": "156", "after": "624", "note": "Jan–Aug avg vs. Sep–Oct 2026"},
+                    {"label": "Cost per lead", "before": "$21.63", "after": "$19.83", "note": "Lower, at nearly 4× the spend"}],
+        "period": "Meta Ads Manager, monthly, Jan–Nov 2026.",
+        "shots": [{"src": "assets/img/work/avu-winner.jpg", "title": "Winning ad", "caption": "Minimalist before-and-after: about $30 per lead and ~90% of spend."},
+                  {"src": "assets/img/work/avu-3reasons.jpg", "title": "Educational", "caption": "3 Reasons Why concept."},
+                  {"src": "assets/img/work/avu-splitface.jpg", "title": "Split face", "caption": "Benefit callouts on a split-face visual."},
+                  {"src": "assets/img/work/avu-gradient.jpg", "title": "Winner variation", "caption": "The winning offer in a new layout."}],
+    },
+    {
         "id": "dailey-aesthetics", "feature": True, "series": "dailey",
         "client": "Dailey Aesthetics", "kicker": "Aesthetics & hormone clinic",
         "headline": "cost per lead down 75%, and four times the leads.",
@@ -150,7 +185,7 @@ CASES = [
                   {"src": "assets/img/work/funnel-sf-dcr.jpg", "title": "Funnel", "caption": "Double Chin Rescue opt-in page I built."}],
     },
     {
-        "id": "elle-medi-spa", "feature": True, "series": "elle",
+        "id": "elle-medi-spa", "feature": False, "series": "elle",
         "client": "Elle Medi Spa", "kicker": "Med spa · Prince Edward Island, Canada",
         "headline": "so many bookings they had to pause the ads.",
         "hero_stat": "Calendar fully booked",
@@ -168,28 +203,6 @@ CASES = [
         "proof": {"src": "assets/img/work/proof-elle-hub.jpg", "caption": "Servedia Hub, Elle Medi Spa, Nov 1–30, 2026: 172 leads, 57 booked appointments, $15.15 cost per booking."},
         "shots": [{"src": "assets/img/work/elle-valuestack.jpg", "title": "Offer ad", "caption": "Value-stack offer creative."},
                   {"src": "assets/img/work/funnel-elle.jpg", "title": "Funnel", "caption": "Opt-in page I built for Elle Medi Spa."}],
-    },
-    {
-        "id": "avu-collective", "feature": False, "series": "avu",
-        "client": "AVU Collective", "kicker": "Med spa · Illinois",
-        "headline": "from 19 bookings a month to 135.",
-        "hero_stat": "7× monthly bookings",
-        "chips": ["7× bookings", "4× leads", "CPB −51%"],
-        "image": "assets/img/work/avu-winner.jpg", "image_alt": "AVU Collective winning before-and-after ad",
-        "situation": "The clinic wanted more booked patients and needed proof that a much bigger budget would still produce affordable leads.",
-        "did": ["Built the account around the Clearlift Pro Non-Surgical Facelift at a clear $199 intro price",
-                "Ran a 14-ad creative test and scaled the winning minimalist before-and-after",
-                "Turned off ads that broke cost-per-lead rules within days to protect a $14K+ monthly budget",
-                "Kept the funnel and ads saying the same offer, word for word"],
-        "result": "In September and October the account averaged 624 leads a month at $19.83, while scaling to $12K+ a month in spend, and 135 booked consults a month at $91 each, up from about 19 a month at $188. The clinic renewed.",
-        "metrics": [{"label": "Booked consults / month", "before": "19", "after": "135", "note": "Cost per booking $188 → $91 (Hub)"},
-                    {"label": "Leads / month", "before": "156", "after": "624", "note": "Jan–Aug avg vs. Sep–Oct 2026"},
-                    {"label": "Cost per lead", "before": "$21.63", "after": "$19.83", "note": "Lower, at nearly 4× the spend"}],
-        "period": "Meta Ads Manager, monthly, Jan–Nov 2026.",
-        "shots": [{"src": "assets/img/work/avu-winner.jpg", "title": "Winning ad", "caption": "Minimalist before-and-after: about $30 per lead and ~90% of spend."},
-                  {"src": "assets/img/work/avu-3reasons.jpg", "title": "Educational", "caption": "3 Reasons Why concept."},
-                  {"src": "assets/img/work/avu-splitface.jpg", "title": "Split face", "caption": "Benefit callouts on a split-face visual."},
-                  {"src": "assets/img/work/avu-gradient.jpg", "title": "Winner variation", "caption": "The winning offer in a new layout."}],
     },
     {
         "id": "mon-petit", "feature": False, "series": "monpetit",

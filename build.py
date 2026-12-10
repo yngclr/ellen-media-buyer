@@ -132,15 +132,11 @@ def turn_body(c):
   <div class="turn__shots">{shots}</div>'''
 
 
-GROWTH = {"id": "growth-system", "image": "assets/img/proof-meta-ads.jpg", "image_alt": "Meta Ads results for the med spa growth system",
-          "kicker": "Med spa growth system", "client": "Busy med spa owner",
-          "headline": "better leads, more bookings, and a full calendar.",
-          "chips": ["Fully booked in month one", "Landing-page strategy", "$50 no-show policy"]}
 
 
 def cases():
-    out = [case_card(1, GROWTH, (SRC / "parts" / "growth_body.html").read_text(), dark=True)]
-    for n, c in enumerate(CASES, 2):
+    out = []
+    for n, c in enumerate(CASES, 1):
         out.append(case_card(n, c, turn_body(c)))
     return "\n".join(out)
 
@@ -195,14 +191,14 @@ def calendar():
     api = SITE.get("booking_api", "").strip()
     widget = f'''<div class="bk" data-api="{e(api)}" data-len="30">
   <aside class="bk__side">
-    <p class="bk__k">discovery call</p>
-    <h3>Free <em>discovery call</em></h3>
+    <p class="bk__k">intro call</p>
+    <h3>Free <em>intro call</em></h3>
     <ul class="bk__meta">
       <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>30 minutes</li>
       <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3"/></svg>Google Meet</li>
       <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><span class="bk__tz">Your time zone</span></li>
     </ul>
-    <p class="bk__note">A short call to see if I can support your business. Times show in your own time zone.</p>
+    <p class="bk__note">A short call to talk about the role and how I work. Times show in your own time zone.</p>
     <p class="bk__chosen" hidden></p>
   </aside>
   <div class="bk__main" aria-live="polite">
@@ -223,8 +219,8 @@ def calendar():
       <div class="bk__fields">
         <label>Name<input name="name" autocomplete="name" required></label>
         <label>Email<input name="email" type="email" autocomplete="email" required></label>
-        <label class="bk__wide">Business name or website<input name="business" autocomplete="organization"></label>
-        <label class="bk__wide">What do you need help with?<textarea name="notes" rows="3"></textarea></label>
+        <label class="bk__wide">Company<input name="business" autocomplete="organization"></label>
+        <label class="bk__wide">Tell me about the role<textarea name="notes" rows="3"></textarea></label>
         <label class="bk__hp" aria-hidden="true">Leave empty<input name="website" tabindex="-1" autocomplete="off"></label>
       </div>
       <p class="bk__err" role="alert" hidden></p>
