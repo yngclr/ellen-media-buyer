@@ -8,6 +8,10 @@ BASE = "https://yngclr.github.io/ellen-media-buyer/"
 BANNED = ["yngclr.github.io/portfolio", "telemed", "full-time", "full time", "need help with",
           "service businesses", "patients", "discovery call", "discovery%20call",
           "100% accuracy", "∞", "paid ads specialist"]
+# Client names stay hidden. The list is kept out of this public repo.
+_names = ROOT / "private-names.txt"
+if _names.exists():
+    BANNED += [n for n in _names.read_text().split("\n") if n.strip()]
 NEED = {"about.html": ["Beasley Media Group", "Jun 2026 – Nov 2026"],
         "contact.html": ["flexible hours"],
         "index.html": ["Media Buyer"]}

@@ -64,7 +64,7 @@ def chart(key):
     pts = [p for p in SERIES.get(key, []) if p["cpl"]]
     if len(pts) < 2:
         return ""
-    cur = "CA$" if key == "namaste" else "$"
+    cur = "CA$" if key == "g" else "$"
     W, H, pad, top = 640, 220, 34, 26
     mx = max(p["cpl"] for p in pts) * 1.15
     bw = (W - pad * 2) / len(pts)
