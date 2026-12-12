@@ -26,7 +26,7 @@ EXPERIENCE = [
     {
         "dates": "Jun 2026 – Nov 2026",
         "role": "Media Buyer",
-        "org": "Servedia · Growth agency for med spas",
+        "org": "Servedia · Growth agency for med spas · Independent contractor",
         "summary": "Ran Meta Ads, offers, funnels, and creative for a book of med spa accounts across the US and Canada, with a focus on lead quality and booked consultations.",
         "did": [
             "Owned Meta Ads strategy, launches, creative testing, and optimization across multiple accounts at once",
@@ -39,7 +39,7 @@ EXPERIENCE = [
     {
         "dates": "Jan 2024 – Jun 2026",
         "role": "Marketing Automation & Media Buying Specialist",
-        "org": "RLR Studios · CA",
+        "org": "RLR Studios · CA · Independent contractor",
         "summary": "Planned and optimized Meta Ads campaigns while building funnels, landing pages, CRM automations, and booking journeys for med spa businesses.",
         "did": [
             "Conducted market analysis and competitor research for med spa campaigns",
@@ -53,7 +53,7 @@ EXPERIENCE = [
     {
         "dates": "Jan 2025 – Aug 2025",
         "role": "Real Estate Virtual Assistant",
-        "org": "Real Estate Investor · TX",
+        "org": "Real Estate Investor · TX · Independent contractor",
         "summary": "Supported lead sourcing, CRM and sales pipelines, automated follow-up, landing pages, KPI tracking, calendars, and client communication.",
         "did": [
             "Managed lead sourcing and FSBO research using Zillow, MLS, Redfin, iSpeedToLead, and Facebook Marketplace",
