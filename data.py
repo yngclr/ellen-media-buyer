@@ -13,7 +13,7 @@ EXPERIENCE = [
     {
         "dates": "Mar 2026 – Present",
         "role": "Conversion Tracking and Optimization Specialist",
-        "org": "Beasley Media Group",
+        "org": "Beasley Media Group · Independent contractor",
         "summary": "Launch and optimize Meta campaigns for advertisers across Beasley's radio stations, handling up to 100 campaigns at a time against contracted impression goals and deadlines.",
         "did": [
             "Launch Meta campaigns from approved orders, built to brand and compliance standards",
